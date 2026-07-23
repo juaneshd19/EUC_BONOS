@@ -1,0 +1,7 @@
+.venv/
+build/
+Insumos/
+Resultado/
+crear_ejecutable.bat
+README.md
+*.pyc
